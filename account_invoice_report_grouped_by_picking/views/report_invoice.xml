@@ -4,9 +4,7 @@
         <xpath expr="//t[contains(@t-set, 'o')]" position="after">
             <t
                 t-set="lines_grouped"
-                t-value="[
-                    lg for lg in o.lines_grouped_by_picking() if lg['line'].display_type not in ('line_section', 'line_note')
-                ]"
+                t-value="o.lines_grouped_by_picking()"
             />
         </xpath>
         <xpath expr="//t[contains(@t-foreach, 'lines')]/t[3]" position="attributes">
